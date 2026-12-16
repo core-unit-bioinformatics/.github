@@ -93,6 +93,19 @@ Affiliations:
 2. Core Unit Bioinformatics, Medical Faculty and University Hospital Düsseldorf, Heinrich Heine University Düsseldorf, Germany
 3. Center for Digital Medicine, Heinrich Heine University Düsseldorf, Germany
 
+---
+
+![Alessio Maggiorelli](https://github.com/core-unit-bioinformatics/.github/raw/main/img/staff/amaggiorelli_cr.jpg)
+
+**Alessio Maggiorelli**
+
+Data Steward in [SFB 1774 CARDIO-DIABETES-CROSSTALK](https://www.medizin.hhu.de/sfb-1774)
+
+Affiliations:
+1. Core Unit Bioinformatics, Medical Faculty and University Hospital Düsseldorf, Heinrich Heine University Düsseldorf, Germany
+2. Institute for Medical Biometry and Bioinformatics, Medical Faculty and University Hospital Düsseldorf, Heinrich Heine University Düsseldorf, Germany
+3. Center for Digital Medicine, Heinrich Heine University Düsseldorf, Germany
+
 
 ## Students
 
